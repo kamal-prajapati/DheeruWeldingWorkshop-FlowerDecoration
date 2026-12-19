@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #faf6f0;
+    color: #241e1c;
+  }
+}
+
+.royal-pattern {
+  background-image: radial-gradient(rgba(198, 156, 70, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
